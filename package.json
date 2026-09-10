@@ -1,0 +1,28 @@
+{
+  "name": "aula-typescript",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node dist/index.js",
+    "dev": "tsx index.ts",
+    "build": "tsc"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@types/inquirer": "^8.2.4",
+    "@types/node": "^26.5.1",
+    "@types/sqlite3": "^3.1.11",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.23.1",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "inquirer": "^8.2.4",
+    "sqlite": "^5.1.1",
+    "sqlite3": "^6.0.1"
+  }
+}
