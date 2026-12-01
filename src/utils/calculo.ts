@@ -1,8 +1,9 @@
-
 export function calcularArcanoPessoal(dataNascimento: string): number {
+  
     const numeros = dataNascimento.replace(/\D/g, ''); 
     
     let soma = 0;
+   
     for (const char of numeros) {
         soma += parseInt(char, 10);
     }
