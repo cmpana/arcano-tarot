@@ -1,3 +1,5 @@
+//Integrantes: Ana Sofia, Diego, Henrique Araújo
+
 // src/index.ts
 import inquirer from 'inquirer';
 import { iniciarBanco } from './database/db';
