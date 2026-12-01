@@ -43,7 +43,6 @@ async function main() {
                 console.log(`📖 Significado: ${carta.descricao}`);
                 console.log(`======================================\n`);
 
-                // Persistência: salva a consulta no banco!
                 await db.run(
                     'INSERT INTO consultas (nome_usuario, data_nascimento, arcano_id) VALUES (?, ?, ?)',
                     [respostas.nome, respostas.data, carta.id]
